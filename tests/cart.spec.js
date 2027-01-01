@@ -1,6 +1,6 @@
 const {test, expect} = require('../fixtures/baseFixture');
 
-test('T05 - Verify cart products', async ({authenticationPage,cartPage})=>{
+test('T05 - Verifyss cart products', async ({authenticationPage,cartPage})=>{
 
     await authenticationPage.addProduct('Sauce Labs Backpack');
     await authenticationPage.openCart();
